@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GeradorDocumentos", "GeradorDocumentos\GeradorDocumentos.csproj", "{8AE577F6-B501-450F-97E7-31F2A6162ACA}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{EB51EA69-2319-4C05-8C8F-B9AD12D7AA6A}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		GeradorDocumentosFactoryMethod.sln = GeradorDocumentosFactoryMethod.sln
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8AE577F6-B501-450F-97E7-31F2A6162ACA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8AE577F6-B501-450F-97E7-31F2A6162ACA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8AE577F6-B501-450F-97E7-31F2A6162ACA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8AE577F6-B501-450F-97E7-31F2A6162ACA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8AE577F6-B501-450F-97E7-31F2A6162ACA} = {EB51EA69-2319-4C05-8C8F-B9AD12D7AA6A}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {34965FEE-53DF-4642-9288-3312A0AFA3EE}
+	EndGlobalSection
+EndGlobal
